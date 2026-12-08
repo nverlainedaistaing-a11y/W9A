@@ -1,5 +1,5 @@
 
-// W9A - JavaScript Variables and Conditionals
+// W9A  -  JavaScript Variables and Conditionals
 
 // User variables
 let age = 25;
